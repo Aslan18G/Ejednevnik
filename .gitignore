@@ -1,0 +1,22 @@
+node_modules/
+dist/
+*.local
+.env
+.env.*
+server/data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tsconfig*.tsbuildinfo
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/captures/
+*.iml
+
+.DS_Store

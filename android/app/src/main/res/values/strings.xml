@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Денник</string>
+    <string name="brand_name">Денник</string>
+    <string name="brand_tagline">ежедневник нового формата</string>
+    <string name="today">Сегодня</string>
+    <string name="tasks">Задачи</string>
+    <string name="workouts">Тренировки</string>
+    <string name="notes">Заметка дня</string>
+    <string name="add_task">Добавить задачу</string>
+    <string name="add_workout">Добавить тренировку</string>
+    <string name="search_hint">Поиск по задачам</string>
+    <string name="task_title_hint">Что нужно сделать?</string>
+    <string name="task_time_hint">Время (например, 09:30)</string>
+    <string name="category">Категория</string>
+    <string name="priority">Приоритет</string>
+    <string name="workout_title_hint">Название тренировки</string>
+    <string name="workout_duration_hint">Длительность, мин</string>
+    <string name="workout_type">Тип тренировки</string>
+    <string name="exercises">Упражнения</string>
+    <string name="add_exercise">Добавить упражнение</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="add">Добавить</string>
+    <string name="delete">Удалить</string>
+    <string name="note_hint">Планы, мысли, итоги дня…</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_active">Активные</string>
+    <string name="filter_done">Готовые</string>
+</resources>

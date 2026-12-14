@@ -1,0 +1,31 @@
+services:
+  dennik:
+    build: .
+    container_name: dennik
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - CARD_SECRET=${CARD_SECRET:-dennik-local-card-secret}
+    volumes:
+      - dennik-data:/app/server/data
+    restart: unless-stopped
+
+  dennik-python:
+    build:
+      context: .
+      dockerfile: server_py/Dockerfile
+    container_name: dennik-python
+    ports:
+      - "3002:3002"
+    environment:
+      - PORT=3002
+      - DB_PATH=/data/planner.db
+      - CARD_SECRET=${CARD_SECRET:-dennik-local-card-secret}
+    volumes:
+      - dennik-python-data:/data
+    restart: unless-stopped
+
+volumes:
+  dennik-data:
+  dennik-python-data:

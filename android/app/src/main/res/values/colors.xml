@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F3F4FB</color>
+    <color name="bg_soft">#FFFFFF</color>
+    <color name="panel">#FFFFFF</color>
+    <color name="panel_alt">#F7F8FD</color>
+    <color name="border">#E3E6F2</color>
+    <color name="border_strong">#C9CEE2</color>
+    <color name="text">#15182B</color>
+    <color name="text_muted">#5C6480</color>
+    <color name="text_dim">#8A91A8</color>
+    <color name="accent">#6C5CFF</color>
+    <color name="accent_2">#12B3A3</color>
+    <color name="accent_soft">#EAE7FF</color>
+    <color name="danger">#E5484D</color>
+    <color name="warning">#F5B942</color>
+    <color name="pink">#FF7EB6</color>
+    <color name="blue">#6CB6FF</color>
+    <color name="input_bg">#F4F5FC</color>
+    <color name="chip_bg">#EEF0F9</color>
+    <color name="scrim">#66000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>

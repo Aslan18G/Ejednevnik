@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff6b6b"/>
+    <stop offset="1" stop-color="#ff9f43"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.26" r="0.68">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="plastic" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e4e9f5"/>
+    <stop offset=".32" stop-color="#ffffff"/>
+    <stop offset=".72" stop-color="#dce2ef"/>
+    <stop offset="1" stop-color="#f7f9ff"/>
+  </linearGradient>
+  <linearGradient id="dark" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0d1220"/>
+    <stop offset=".42" stop-color="#2c344c"/>
+    <stop offset="1" stop-color="#101522"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f7f9fd"/>
+    <stop offset=".42" stop-color="#a7b1c7"/>
+    <stop offset=".6" stop-color="#e8ecf5"/>
+    <stop offset="1" stop-color="#7a8499"/>
+  </linearGradient>
+  <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7b859a"/>
+    <stop offset=".3" stop-color="#f5f7fb"/>
+    <stop offset=".62" stop-color="#a9b3c7"/>
+    <stop offset="1" stop-color="#697388"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#353c52"/>
+    <stop offset=".5" stop-color="#161b2b"/>
+    <stop offset="1" stop-color="#2a3145"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect width="800" height="500" fill="url(#glow)"/>
+<g fill="#ffffff" opacity=".14">
+  <circle cx="92" cy="88" r="48"/>
+  <circle cx="706" cy="112" r="62"/>
+  <circle cx="640" cy="382" r="26"/>
+  <circle cx="142" cy="392" r="20"/>
+  <circle cx="470" cy="64" r="16"/>
+</g>
+<ellipse cx="400" cy="452" rx="270" ry="30" fill="#050814" opacity=".26"/>
+<g>
+    <rect x="296" y="182" width="208" height="226" rx="36" fill="url(#plastic)"/>
+    <rect x="424.96000000000004" y="200" width="58.24000000000001" height="190" rx="20" fill="#101728" opacity=".09"/>
+    <rect x="312" y="216" width="16" height="160" rx="8" fill="#ffffff" opacity=".6"/>
+    <rect x="286" y="138" width="228" height="62" rx="22" fill="url(#dark)"/>
+    <rect x="292" y="128" width="216" height="20" rx="10" fill="#3a425c"/>
+    <rect x="304" y="134" width="83.2" height="7" rx="4" fill="#ffffff" opacity=".18"/>
+    <rect x="318" y="242" width="164" height="130" rx="20" fill="#ffffff" opacity=".95"/>
+    <path d="M318 262 Q318 242 338 242 L462 242 Q482 242 482 262 L482 288 L318 288 Z" fill="#ff6b6b"/>
+    <rect x="318" y="282" width="164" height="6" fill="#ff6b6b" opacity=".85"/>
+    <text x="400" y="336" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2" fill="#6c7891">IRONLAB</text>
+    <text x="400" y="371" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="25" font-weight="800" fill="#121828">PRE-FIRE</text>
+    <text x="400" y="396" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="12" fill="#64708a">Предтренировочный комплекс · 300 г</text>
+    <path d="M412 306 L380 334 L402 334 L388 356 L424 324 L402 324 Z" fill="#ff6b6b"/>
+    <rect x="310" y="206" width="180" height="16" rx="8" fill="url(#shine)"/>
+  </g>
+</svg>

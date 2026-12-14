@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4cc9f0"/>
+    <stop offset="1" stop-color="#7c6cff"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.26" r="0.68">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="plastic" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e4e9f5"/>
+    <stop offset=".32" stop-color="#ffffff"/>
+    <stop offset=".72" stop-color="#dce2ef"/>
+    <stop offset="1" stop-color="#f7f9ff"/>
+  </linearGradient>
+  <linearGradient id="dark" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0d1220"/>
+    <stop offset=".42" stop-color="#2c344c"/>
+    <stop offset="1" stop-color="#101522"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f7f9fd"/>
+    <stop offset=".42" stop-color="#a7b1c7"/>
+    <stop offset=".6" stop-color="#e8ecf5"/>
+    <stop offset="1" stop-color="#7a8499"/>
+  </linearGradient>
+  <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7b859a"/>
+    <stop offset=".3" stop-color="#f5f7fb"/>
+    <stop offset=".62" stop-color="#a9b3c7"/>
+    <stop offset="1" stop-color="#697388"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#353c52"/>
+    <stop offset=".5" stop-color="#161b2b"/>
+    <stop offset="1" stop-color="#2a3145"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect width="800" height="500" fill="url(#glow)"/>
+<g fill="#ffffff" opacity=".14">
+  <circle cx="92" cy="88" r="48"/>
+  <circle cx="706" cy="112" r="62"/>
+  <circle cx="640" cy="382" r="26"/>
+  <circle cx="142" cy="392" r="20"/>
+  <circle cx="470" cy="64" r="16"/>
+</g>
+<ellipse cx="400" cy="452" rx="270" ry="30" fill="#050814" opacity=".26"/>
+<g><g transform="rotate(-16 250 300)">
+      <ellipse cx="250" cy="300" rx="86" ry="124" fill="none" stroke="#7c6cff" stroke-width="26" opacity=".92"/>
+      <ellipse cx="250" cy="300" rx="86" ry="124" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="6"/>
+    </g><g transform="rotate(-8 310 278)">
+      <ellipse cx="310" cy="278" rx="82" ry="116" fill="none" stroke="#ff7eb6" stroke-width="26" opacity=".92"/>
+      <ellipse cx="310" cy="278" rx="82" ry="116" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="6"/>
+    </g><g transform="rotate(0 370 256)">
+      <ellipse cx="370" cy="256" rx="78" ry="108" fill="none" stroke="#39d4c4" stroke-width="26" opacity=".92"/>
+      <ellipse cx="370" cy="256" rx="78" ry="108" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="6"/>
+    </g><g transform="rotate(8 430 234)">
+      <ellipse cx="430" cy="234" rx="74" ry="100" fill="none" stroke="#f5b942" stroke-width="26" opacity=".92"/>
+      <ellipse cx="430" cy="234" rx="74" ry="100" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="6"/>
+    </g><g transform="rotate(16 490 212)">
+      <ellipse cx="490" cy="212" rx="70" ry="92" fill="none" stroke="#6cb6ff" stroke-width="26" opacity=".92"/>
+      <ellipse cx="490" cy="212" rx="70" ry="92" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="6"/>
+    </g>
+    <text x="400" y="458" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#ffffff" fill-opacity=".82">НАБОР ЭСПАНДЕРОВ · 5 УРОВНЕЙ</text>
+  </g>
+</svg>

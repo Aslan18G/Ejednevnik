@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7eb6"/>
+    <stop offset="1" stop-color="#b07cff"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.26" r="0.68">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="plastic" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e4e9f5"/>
+    <stop offset=".32" stop-color="#ffffff"/>
+    <stop offset=".72" stop-color="#dce2ef"/>
+    <stop offset="1" stop-color="#f7f9ff"/>
+  </linearGradient>
+  <linearGradient id="dark" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0d1220"/>
+    <stop offset=".42" stop-color="#2c344c"/>
+    <stop offset="1" stop-color="#101522"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f7f9fd"/>
+    <stop offset=".42" stop-color="#a7b1c7"/>
+    <stop offset=".6" stop-color="#e8ecf5"/>
+    <stop offset="1" stop-color="#7a8499"/>
+  </linearGradient>
+  <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7b859a"/>
+    <stop offset=".3" stop-color="#f5f7fb"/>
+    <stop offset=".62" stop-color="#a9b3c7"/>
+    <stop offset="1" stop-color="#697388"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#353c52"/>
+    <stop offset=".5" stop-color="#161b2b"/>
+    <stop offset="1" stop-color="#2a3145"/>
+  </linearGradient>
+
+    <linearGradient id="vinylA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fc0"/><stop offset="1" stop-color="#b07cff"/></linearGradient>
+    <linearGradient id="vinylB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb36b"/><stop offset="1" stop-color="#ff7eb6"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect width="800" height="500" fill="url(#glow)"/>
+<g fill="#ffffff" opacity=".14">
+  <circle cx="92" cy="88" r="48"/>
+  <circle cx="706" cy="112" r="62"/>
+  <circle cx="640" cy="382" r="26"/>
+  <circle cx="142" cy="392" r="20"/>
+  <circle cx="470" cy="64" r="16"/>
+</g>
+<ellipse cx="400" cy="452" rx="270" ry="30" fill="#050814" opacity=".26"/>
+<g>
+    <g transform="rotate(-18 400 260)">
+      <rect x="250" y="236" width="300" height="32" rx="16" fill="url(#metalH)"/>
+      <g>
+        <circle cx="240" cy="252" r="76" fill="url(#vinylA)"/>
+        <circle cx="240" cy="252" r="76" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/>
+        <circle cx="240" cy="252" r="22" fill="#ffffff" opacity=".22"/>
+        <circle cx="560" cy="252" r="76" fill="url(#vinylB)"/>
+        <circle cx="560" cy="252" r="76" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="4"/>
+        <circle cx="560" cy="252" r="22" fill="#ffffff" opacity=".22"/>
+        <text x="240" y="260" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="800" fill="#fff">2</text>
+        <text x="560" y="260" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="800" fill="#fff">2</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6cb6ff"/>
+    <stop offset="1" stop-color="#7c6cff"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.26" r="0.68">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".42"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="plastic" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e4e9f5"/>
+    <stop offset=".32" stop-color="#ffffff"/>
+    <stop offset=".72" stop-color="#dce2ef"/>
+    <stop offset="1" stop-color="#f7f9ff"/>
+  </linearGradient>
+  <linearGradient id="dark" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0d1220"/>
+    <stop offset=".42" stop-color="#2c344c"/>
+    <stop offset="1" stop-color="#101522"/>
+  </linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f7f9fd"/>
+    <stop offset=".42" stop-color="#a7b1c7"/>
+    <stop offset=".6" stop-color="#e8ecf5"/>
+    <stop offset="1" stop-color="#7a8499"/>
+  </linearGradient>
+  <linearGradient id="metalH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7b859a"/>
+    <stop offset=".3" stop-color="#f5f7fb"/>
+    <stop offset=".62" stop-color="#a9b3c7"/>
+    <stop offset="1" stop-color="#697388"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#353c52"/>
+    <stop offset=".5" stop-color="#161b2b"/>
+    <stop offset="1" stop-color="#2a3145"/>
+  </linearGradient>
+
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b87820"/><stop offset=".4" stop-color="#e3a33a"/><stop offset="1" stop-color="#9b6418"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect width="800" height="500" fill="url(#glow)"/>
+<g fill="#ffffff" opacity=".14">
+  <circle cx="92" cy="88" r="48"/>
+  <circle cx="706" cy="112" r="62"/>
+  <circle cx="640" cy="382" r="26"/>
+  <circle cx="142" cy="392" r="20"/>
+  <circle cx="470" cy="64" r="16"/>
+</g>
+<ellipse cx="400" cy="452" rx="270" ry="30" fill="#050814" opacity=".26"/>
+<g>
+    <rect x="326" y="196" width="148" height="230" rx="28" fill="url(#amber)"/>
+    <rect x="342" y="160" width="116" height="58" rx="16" fill="url(#dark)"/>
+    <rect x="348" y="152" width="104" height="18" rx="9" fill="#3a425c"/>
+    <rect x="336" y="246" width="128" height="128" rx="14" fill="#ffffff" opacity=".96"/>
+    <rect x="336" y="246" width="128" height="30" rx="14" fill="#6cb6ff"/>
+    <text x="400" y="306" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.5" fill="#6c7891">VitaSport</text>
+    <text x="400" y="332" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" font-weight="800" fill="#121828">OMEGA-3</text>
+    <text x="400" y="352" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="10.5" fill="#64708a">90 капсул · EPA/DHA</text>
+    <rect x="338" y="212" width="14" height="196" rx="7" fill="#ffffff" opacity=".55"/>
+    <g transform="translate(544 370) rotate(-24)">
+      <rect x="-42" y="-18" width="84" height="36" rx="18" fill="#f2b84b"/>
+      <rect x="-42" y="-18" width="42" height="36" rx="18" fill="#ffd97a"/>
+      <ellipse cx="0" cy="-5" rx="26" ry="7" fill="#fff" opacity=".35"/>
+    </g>
+    <g transform="translate(236 402) rotate(18)">
+      <rect x="-34" y="-15" width="68" height="30" rx="15" fill="#e8a93a"/>
+      <rect x="-34" y="-15" width="34" height="30" rx="15" fill="#ffe08f"/>
+    </g>
+  </g>
+</svg>
